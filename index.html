@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>资源跳转按钮</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+        
+        .btn-container {
+            text-align: center;
+        }
+        
+        .jump-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            box-shadow: 0 4px #999;
+            transition: background-color 0.3s;
+        }
+        
+        .jump-btn:hover {
+            background-color: #45a049;
+        }
+        
+        .jump-btn:active {
+            background-color: #3e8e41;
+            box-shadow: 0 2px #666;
+            transform: translateY(2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="btn-container">
+        <button class="jump-btn" onclick="window.location.href='https://lpsresource.ooowl.net'">
+            点击跳转至资源页面
+        </button>
+    </div>
+</body>
+</html>
